@@ -1,0 +1,25 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email
+- Result: claude give me an email without knowing what the email for and what the company is and what is my position
+- Improved prompt: im a project manager at Limo(40 person comapny) , the comapny is moving its headquarters to the planet Magrathea, and i descide to follow. the move will be after 5 weeks, the current year is 7419. write me an email for my boss asking 
+- Result: now the email fit my position and asking my manager for what i need , and when the company will move 
+- What made the difference: the difference shows when i give the ai more details about me and what is needed in specific 
+
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result: the ai suggest a 3 plates with each time needed , but he dont know how much persons on the table to deside the size of the food and how much time i have 
+- Improved prompt: we are 4 persons(2 children). give me a quick to make dinner 
+
+- What made the difference: the result give me a specific suggest with a  ingrediantes size needed for 4 people and the step of how to do it
+
+
+MESSAGE 3
+- Tool used: Claude 
+- Original prompt: explain pensions
+- Result: the result is advance that explain the pension and give me the types of it 
+- Improved prompt: explain the pension for my 9 years old kid who is asking his grandmother why she is not working anymore
+- Result: he make it simple as posibble for kid to understand it and why his grandmother is not working 
+- What made the difference: the level of how describe the information match the age of who is asking
