@@ -12,7 +12,7 @@ MESSAGE 2
 - Original prompt: dinner idea
 - Result: the ai suggest a 3 plates with each time needed , but he dont know how much persons on the table to deside the size of the food and how much time i have 
 - Improved prompt: we are 4 persons(2 children). give me a quick to make dinner 
-
+- Result: the ai give me a specific dish for 4 persons with 30 min max time 
 - What made the difference: the result give me a specific suggest with a  ingrediantes size needed for 4 people and the step of how to do it
 
 
